@@ -3,8 +3,9 @@ pipeline {
 
     environment {
         // Must match the ID you created in Jenkins credentials
-        DOCKER_CRED_ID = 'dockerhub-creds' 
-        DOCKER_IMAGE = 'your-dockerhub-username/simple-calculator-java'
+        DOCKER_CRED_ID = 'Docker_Creds' 
+        DOCKER_IMAGE = 'anshgupta0310/imt2023540'
+        
     }
 
     tools {
